@@ -12,7 +12,7 @@ We all know that paying our employees or vendors is an essential aspect of any b
 
 * Cost-Effective: Mass Payment is cost-effective compared to other payment methods. By making multiple payments at once, you can save on transaction fees and reduce the administrative costs of making payments.
 
-* Increased Security: Mass Payment offers enhanced security compared to traditional payment methods. Payments are made through a secure platform, and sensitive data is encrypted to ensure that it is kept safe.
+* Increased Security: [Mass Payment offers enhanced security](https://www.dsgpay.com/data-security-considerations-when-using-mass-payments) compared to traditional payment methods. Payments are made through a secure platform, and sensitive data is encrypted to ensure that it is kept safe.
 
 * Improved Record Keeping: Mass Payment provides detailed reports on all payments made, making it easier to track payments and keep accurate records.
 
